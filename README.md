@@ -90,6 +90,8 @@ Você deve ter instalado na sua máquina:
 
 Utilize as seguintes contas para testar os diferentes níveis de permissão. A senha padrão para todos os usuários é: `123456`
 
-| **Funcionário** | funcionario@uffs.br | Gerencia todos os cadastros, vê todas as consultas/exames. |
-| **Médico** | medico@uffs.br | Vê seus pacientes, solicita/gerencia exames e consultas que estão vinculados ao seu CRM. |
-| **Paciente** | paciente@uffs.br | Vê apenas seu perfil, suas consultas e seus exames. |
+**Funcionário** | funcionario@uffs.br | Gerencia todos os cadastros, vê todas as consultas/exames.
+
+**Médico** | medico@uffs.br | Vê seus pacientes, solicita/gerencia exames e consultas que estão vinculados ao seu CRM.
+
+**Paciente** | paciente@uffs.br | Vê apenas seu perfil, suas consultas e seus exames.
